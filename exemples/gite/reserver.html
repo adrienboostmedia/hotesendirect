@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Réserver en direct – Le Domaine des Hirondelles</title>
+<meta name="description" content="Réservez en direct à Valmoreau : calendrier, tarifs par saison et demande en ligne, sans commission.">
+<meta name="robots" content="noindex, nofollow">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Réserver en direct – Le Domaine des Hirondelles">
+<meta property="og:description" content="Réservez en direct à Valmoreau : calendrier, tarifs par saison et demande en ligne, sans commission.">
+<meta property="og:locale" content="fr_FR">
+
+
+<link rel="stylesheet" href="assets/theme.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="lien-evitement" href="#contenu">Aller au contenu</a>
+<div class="bandeau-demo" role="note">Site de démonstration : établissement, tarifs et avis fictifs. Le calendrier et le calcul des prix sont réels.</div>
+<header class="entete">
+  <div class="conteneur entete-in">
+    <a class="marque" href="index.html"><span>Le Domaine des Hirondelles</span></a>
+    <button class="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span><span></span></button>
+    <nav id="nav" aria-label="Navigation principale"><ul><li><a href="index.html">Accueil</a></li><li><a href="hebergements.html">Hébergements</a></li><li><a href="reserver.html" aria-current="page">Réserver</a></li><li><a href="decouvrir.html">Découvrir</a></li><li><a class="btn-menu" href="contact.html">Contact</a></li></ul></nav>
+  </div>
+</header>
+<main id="contenu">
+<section class="conteneur section">
+<h1>Réserver en direct</h1>
+<p class="intro">Choisissez vos dates : le prix s'affiche immédiatement. Votre demande nous arrive directement, sans intermédiaire ni commission.</p>
+<div class="resa">
+  <div class="resa-gauche">
+    <label class="champ">1. Hébergement<select id="resa-heb"><option value="gite-du-verger">Le gîte du Verger</option><option value="chambre-lavande">La chambre Lavande</option></select></label>
+    <div class="champ"><span class="etiq" id="etiq-cal">2. Dates d'arrivée et de départ</span>
+      <div class="cal-nav"><button type="button" id="resa-prev" aria-label="Mois précédent">‹</button><button type="button" id="resa-next" aria-label="Mois suivant">›</button></div>
+      <div id="resa-calendrier" aria-labelledby="etiq-cal"></div>
+      <p class="legende"><span class="pastille libre"></span>Libre <span class="pastille occupe"></span>Indisponible <span class="pastille choix"></span>Votre séjour</p>
+    </div>
+  </div>
+  <div class="resa-droite">
+    <div class="champ"><span class="etiq">3. Voyageurs</span>
+      <div class="deux">
+        <label>Adultes<input id="resa-adultes" type="number" min="1" value="2"></label>
+        <label>Enfants<input id="resa-enfants" type="number" min="0" value="0"></label>
+      </div></div>
+    <div class="recap" aria-live="polite">
+      <p id="resa-dates" class="recap-dates">Sélectionnez votre date d'arrivée.</p>
+      <div id="resa-prix"></div>
+      <p id="resa-erreur" class="erreur" role="alert"></p>
+    </div>
+    <form id="resa-form" class="formulaire" novalidate hidden>
+      <span class="etiq">4. Vos coordonnées</span>
+      <label>Nom<input name="nom" required autocomplete="name"></label>
+      <label>E-mail<input name="email" type="email" required autocomplete="email"></label>
+      <label>Téléphone<input name="tel" type="tel" autocomplete="tel"></label>
+      <label>Message (facultatif)<textarea name="message" rows="3"></textarea></label>
+      <label class="piege" aria-hidden="true">Ne pas remplir<input name="site_web" tabindex="-1" autocomplete="off"></label>
+      <label class="case"><input type="checkbox" name="consent" required> J'accepte que mes données soient utilisées pour répondre à ma demande (voir <a href="mentions-legales.html">confidentialité</a>).</label>
+      <button class="btn" type="submit">Envoyer ma demande de réservation</button>
+      <p class="statut" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</div>
+</section>
+<section class="section-fond"><div class="conteneur"><h2>Tarifs et conditions</h2><div class="tableau-wrap"><table class="tarifs"><caption>Prix par nuit selon la saison</caption>
+<thead><tr><th scope="col">Hébergement</th><th scope="col">Basse saison</th><th scope="col">Moyenne saison</th><th scope="col">Haute saison</th><th scope="col">Vacances de fin d&#x27;année</th></tr></thead><tbody><tr><th scope="row">Le gîte du Verger</th><td>95&nbsp;€</td><td>120&nbsp;€</td><td>160&nbsp;€</td><td>150&nbsp;€</td></tr><tr><th scope="row">La chambre Lavande</th><td>70&nbsp;€</td><td>85&nbsp;€</td><td>105&nbsp;€</td><td>95&nbsp;€</td></tr><tr class="min"><th scope="row">Séjour minimum</th><td>2 nuits</td><td>2 nuits</td><td>3 nuits</td><td>3 nuits</td></tr></tbody></table></div><ul class="periodes"><li><strong>Basse saison :</strong> le reste de l'année</li><li><strong>Moyenne saison :</strong> du 1 avril au 30 juin ; du 1 septembre au 31 octobre</li><li><strong>Haute saison :</strong> du 1 juillet au 31 août</li><li><strong>Vacances de fin d&#x27;année :</strong> du 20 décembre au 3 janvier</li></ul><h3>À savoir</h3><ul class="puces"><li>Remise de 10 % à partir de 7 nuits.</li><li>Taxe de séjour : 1 € par adulte et par nuit, en supplément.</li><li>Arrivée : 16h00 - 19h00. Départ : avant 11h00.</li><li>Une demande de réservation n&#x27;est définitive qu&#x27;après confirmation par nos soins.</li><li>Acompte de 30 % à la réservation, solde à l&#x27;arrivée.</li><li>Annulation gratuite jusqu&#x27;à 15 jours avant l&#x27;arrivée.</li></ul></div></section></main>
+<footer class="pied">
+  <div class="conteneur pied-in">
+    <div><strong>Le Domaine des Hirondelles</strong><p>Gîte et chambre d&#x27;hôtes</p></div>
+    <div><p>12 chemin des Hirondelles<br>00000 Valmoreau</p><p><a href="tel:+33199001234">01 99 00 12 34</a></p><p><a href="mailto:contact@domaine-des-hirondelles.example">contact@domaine-des-hirondelles.example</a></p></div>
+    <div>
+      <ul class="pied-liens"><li><a href="index.html">Accueil</a></li><li><a href="hebergements.html">Hébergements</a></li><li><a href="reserver.html">Réserver</a></li><li><a href="decouvrir.html">Découvrir</a></li><li><a href="contact.html">Contact</a></li><li><a href="mentions-legales.html">Mentions légales et confidentialité</a></li></ul>
+      <p class="petit">Ce site n'utilise aucun cookie de suivi.</p>
+      
+    </div>
+  </div>
+</footer>
+<script src="assets/main.js"></script>
+<script type="application/json" id="config-reservation">{"etablissement": "Le Domaine des Hirondelles", "email": "contact@domaine-des-hirondelles.example", "hebergements": [{"id": "gite-du-verger", "nom": "Le gîte du Verger", "capacite": 6, "tarifs": {"basse": 95, "moyenne": 120, "haute": 160, "fetes": 150}, "menage": 60, "voyageurs_inclus": 4, "supplement_voyageur_nuit": 12}, {"id": "chambre-lavande", "nom": "La chambre Lavande", "capacite": 2, "tarifs": {"basse": 70, "moyenne": 85, "haute": 105, "fetes": 95}, "menage": 0, "voyageurs_inclus": 2, "supplement_voyageur_nuit": 0}], "saison_par_defaut": "basse", "saisons": [{"id": "basse", "nom": "Basse saison", "nuits_min": 2, "periodes": []}, {"id": "moyenne", "nom": "Moyenne saison", "nuits_min": 2, "periodes": [{"du": "04-01", "au": "06-30"}, {"du": "09-01", "au": "10-31"}]}, {"id": "haute", "nom": "Haute saison", "nuits_min": 3, "periodes": [{"du": "07-01", "au": "08-31"}]}, {"id": "fetes", "nom": "Vacances de fin d'année", "nuits_min": 3, "periodes": [{"du": "12-20", "au": "01-03"}]}], "remises": [{"nuits_min": 7, "pourcent": 10}], "taxe_adulte_nuit": 1.0, "acompte_pourcent": 30, "envoi": {"mode": "demo"}, "nom": "Le Domaine des Hirondelles", "indisponibilites": [{"hebergement": "gite-du-verger", "du": "2027-07-10", "au": "2027-07-16"}, {"hebergement": "gite-du-verger", "du": "2027-08-01", "au": "2027-08-08"}, {"hebergement": "chambre-lavande", "du": "2027-07-20", "au": "2027-07-23"}]}</script>
+<script src="assets/reservation.js"></script>
+</body>
+</html>
