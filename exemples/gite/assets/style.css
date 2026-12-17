@@ -1,0 +1,163 @@
+/* Modèle de site gîte / chambres d'hôtes.
+   Les couleurs et polices viennent de theme.css (généré depuis donnees.json).
+   Ne pas modifier ce fichier pour un client : tout se règle dans donnees.json. */
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--police-texte);color:var(--texte);background:var(--fond);line-height:1.65;font-size:1.0625rem}
+img{max-width:100%;display:block}
+a{color:var(--c1)}
+a:hover{text-decoration:none}
+h1,h2,h3{font-family:var(--police-titres);line-height:1.2;color:var(--c1);margin:0 0 .6em}
+h1{font-size:clamp(2rem,5vw,3rem)}
+h2{font-size:clamp(1.6rem,3.5vw,2.2rem)}
+h3{font-size:1.35rem}
+p{margin:0 0 1em}
+.conteneur{width:min(1120px,92%);margin-inline:auto}
+.section{padding:3.5rem 0}
+.section-fond{background:color-mix(in srgb,var(--c1) 7%,var(--fond));padding:3.5rem 0}
+.texte-centre{text-align:center}
+.intro{font-size:1.2rem;max-width:62ch}
+.texte-centre .intro,.texte-centre p{margin-inline:auto;max-width:62ch}
+.petit{font-size:.9rem;opacity:.85}
+.etiquette{font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;color:var(--c2);font-weight:700;margin:0 0 .4em}
+.lien-evitement{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:.7rem 1rem;z-index:99}
+.lien-evitement:focus{left:0}
+:focus-visible{outline:3px solid var(--c2);outline-offset:2px}
+
+/* Bandeau des sites de démonstration */
+.bandeau-demo{background:#26302c;color:#fff;text-align:center;font-size:.85rem;padding:.45rem 1rem;letter-spacing:.01em}
+
+/* Boutons */
+.btn{display:inline-block;background:var(--c1);color:#fff;border:2px solid var(--c1);padding:.8rem 1.5rem;border-radius:999px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px);background:color-mix(in srgb,var(--c1) 85%,#000)}
+.btn-clair{background:#fff;color:var(--c1);border-color:#fff}
+.btn-clair:hover{background:#f0f0f0}
+.btn-contour{background:transparent;color:#fff;border-color:#fff}
+.btn-contour:hover{background:rgba(255,255,255,.15)}
+.btn[disabled]{opacity:.5;cursor:not-allowed;transform:none}
+
+/* En-tête */
+.entete{position:sticky;top:0;z-index:20;background:var(--fond);border-bottom:1px solid color-mix(in srgb,var(--texte) 12%,transparent)}
+.entete-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.marque{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-family:var(--police-titres);font-weight:700;font-size:1.25rem;color:var(--c1)}
+.logo{height:42px;width:auto}
+nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;align-items:center}
+nav a{text-decoration:none;color:var(--texte);font-weight:600;padding:.3rem 0;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current=page]{border-bottom-color:var(--c2)}
+nav .btn-menu{background:var(--c1);color:#fff;padding:.5rem 1.1rem;border-radius:999px;border:0}
+.burger{display:none;background:none;border:0;padding:.5rem;cursor:pointer}
+.burger span{display:block;width:26px;height:3px;background:var(--c1);margin:5px 0;border-radius:2px}
+@media(max-width:860px){
+  .burger{display:block}
+  nav{position:absolute;left:0;right:0;top:100%;background:var(--fond);border-bottom:1px solid #0002;display:none}
+  nav.ouvert{display:block}
+  nav ul{flex-direction:column;align-items:stretch;gap:0;padding:.5rem 4%}
+  nav li a{display:block;padding:.9rem 0;border-bottom:1px solid #0001}
+  nav .btn-menu{display:inline-block;margin:.7rem 0}
+}
+
+/* Accueil */
+.hero{position:relative;min-height:min(78vh,640px);display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-voile{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.65),rgba(0,0,0,.15) 60%)}
+.hero-texte{position:relative;padding:3rem 0}
+.hero h1{color:#fff;max-width:18ch}
+.hero .etiquette{color:#fff;opacity:.9}
+.hero-slogan{font-size:1.25rem;max-width:44ch}
+.hero .btn{margin:.3rem .5rem .3rem 0}
+.bande{background:var(--c1);color:#fff}
+.forts{list-style:none;margin:0 auto;padding:1.2rem 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.8rem 1.5rem;text-align:center;font-weight:600}
+.cta{background:var(--c1);color:#fff;padding:3.5rem 0}
+.cta h2{color:#fff}
+.grille-avis{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;margin-top:1.5rem}
+blockquote{margin:0;background:#fff;border-left:4px solid var(--c2);padding:1.3rem 1.5rem;border-radius:8px;box-shadow:0 2px 10px #0001}
+blockquote footer{font-size:.9rem;font-weight:700;color:var(--c1)}
+
+/* Cartes d'hébergement */
+.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.8rem;margin-top:2rem}
+.liste{display:grid;gap:2.5rem;margin-top:2rem}
+.carte{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 4px 18px #0001;display:flex;flex-direction:column}
+.carte-photo{aspect-ratio:4/3;overflow:hidden;background:#ddd}
+.liste .carte-photo{aspect-ratio:16/8}
+.liste .carte-corps{padding:1.8rem 2rem 2rem}
+.liste .carte-corps>p:not(.etiquette):not(.infos):not(.prix-depuis){max-width:70ch}
+.carte-photo img{width:100%;height:100%;object-fit:cover}
+.carte-corps{padding:1.5rem;display:flex;flex-direction:column;gap:.2rem;flex:1}
+.carte-corps .btn{align-self:flex-start;margin-top:auto}
+.infos{color:color-mix(in srgb,var(--texte) 75%,transparent);font-size:.95rem}
+.prix-depuis{margin-top:.5rem}
+.prix-depuis strong{font-size:1.4rem;color:var(--c1)}
+.puces{padding-left:1.2rem;columns:2;margin:.5rem 0 1rem}
+.mini-galerie{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:.5rem;margin-bottom:1rem}
+.mini-galerie img{aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+@media(max-width:760px){.liste .carte-photo{aspect-ratio:4/3}.liste .carte-corps{padding:1.4rem}.puces{columns:1}}
+
+/* Découvrir */
+.grille-lieux{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;margin:2rem 0 3rem}
+.lieu{background:#fff;padding:1.4rem;border-radius:12px;box-shadow:0 2px 12px #0001}
+.galerie{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin-top:1.2rem}
+.galerie figure{margin:0}
+.galerie img{aspect-ratio:4/3;object-fit:cover;width:100%;border-radius:10px}
+.galerie figcaption{font-size:.9rem;padding:.4rem .2rem}
+
+/* Contact, formulaires, FAQ */
+.deux-col{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+@media(max-width:860px){.deux-col{grid-template-columns:1fr}}
+.formulaire{display:grid;gap:1rem}
+.formulaire label,.champ{display:grid;gap:.3rem;font-weight:600}
+.etiq{font-weight:700;color:var(--c1);font-size:1.05rem;display:block;margin-bottom:.3rem}
+input,select,textarea{font:inherit;padding:.7rem .8rem;border:1.5px solid color-mix(in srgb,var(--texte) 35%,transparent);border-radius:8px;background:#fff;color:var(--texte);width:100%}
+.case{display:flex!important;gap:.6rem;align-items:flex-start;font-weight:400!important;font-size:.92rem}
+.case input{width:auto;margin-top:.3rem}
+.piege{position:absolute;left:-9999px}
+.statut{margin:0;font-weight:700}
+.statut.ok{color:#1b6b3a}.statut.ko,.erreur{color:#a32020;font-weight:700}
+details{background:#fff;border-radius:10px;padding:1rem 1.3rem;margin-bottom:.7rem;box-shadow:0 1px 6px #0001}
+summary{cursor:pointer;font-weight:700}
+.texte-long{max-width:780px}
+.pied{background:#1f2724;color:#e8ece9;padding:2.5rem 0;margin-top:0}
+.pied a{color:#fff}
+.pied-in{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem}
+.pied-liens{list-style:none;padding:0;margin:0 0 1rem}
+
+/* Réservation */
+[hidden]{display:none!important}
+.resa{display:grid;grid-template-columns:1.15fr 1fr;gap:2.5rem;margin-top:2rem;align-items:start}
+.resa-gauche,.resa-droite{display:grid;gap:1.5rem}
+.resa-droite .recap{margin:0}
+@media(max-width:900px){.resa{grid-template-columns:1fr}}
+.deux{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.cal-nav{display:flex;justify-content:space-between;margin-bottom:.4rem}
+.cal-nav button{background:#fff;border:1.5px solid var(--c1);color:var(--c1);width:2.6rem;height:2.6rem;border-radius:50%;font-size:1.4rem;cursor:pointer;line-height:1}
+.cal-nav button:disabled{opacity:.35;cursor:not-allowed}
+.mois-grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem}
+.mois h3{font-size:1.15rem;text-align:center;text-transform:capitalize;margin-bottom:.5rem}
+.jours{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center}
+.jours .entete-j{font-size:.78rem;font-weight:700;opacity:.7;padding:.3rem 0}
+.jour{aspect-ratio:1;border:0;border-radius:8px;background:#fff;font:inherit;font-weight:600;cursor:pointer;color:var(--texte);padding:0}
+.jour:hover:not(:disabled){outline:2px solid var(--c1)}
+.jour:disabled{cursor:not-allowed;color:#999;background:transparent}
+.jour.occupe:disabled{background:repeating-linear-gradient(45deg,#e7e2d9,#e7e2d9 4px,#f4f1ea 4px,#f4f1ea 8px);text-decoration:line-through}
+.jour.choix{background:color-mix(in srgb,var(--c1) 22%,#fff)}
+.jour.borne{background:var(--c1);color:#fff}
+.vide{visibility:hidden}
+.legende{font-size:.85rem;display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;align-items:center;margin-top:.8rem}
+.pastille{display:inline-block;width:.9rem;height:.9rem;border-radius:3px;margin-right:.3rem;vertical-align:middle;border:1px solid #0003}
+.pastille.libre{background:#fff}
+.pastille.occupe{background:repeating-linear-gradient(45deg,#e7e2d9,#e7e2d9 3px,#f4f1ea 3px,#f4f1ea 6px)}
+.pastille.choix{background:var(--c1)}
+.recap{background:#fff;border-radius:12px;padding:1.3rem;margin:1.2rem 0;box-shadow:0 2px 12px #0001}
+.recap-dates{font-weight:700;font-size:1.1rem;margin-bottom:.6rem}
+.ligne-prix{display:flex;justify-content:space-between;gap:1rem;padding:.25rem 0;border-bottom:1px dashed #0002}
+.ligne-prix.total{font-size:1.25rem;font-weight:800;color:var(--c1);border-bottom:0;padding-top:.7rem}
+.note{font-size:.88rem;opacity:.85;margin-top:.7rem}
+.tableau-wrap{overflow-x:auto;margin:1rem 0 1.5rem}
+table.tarifs{border-collapse:collapse;width:100%;background:#fff;border-radius:10px;overflow:hidden;min-width:520px}
+.tarifs caption{text-align:left;font-weight:700;padding:.5rem 0}
+.tarifs th,.tarifs td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid #0001}
+.tarifs thead th{background:var(--c1);color:#fff}
+.tarifs tr.min td,.tarifs tr.min th{font-size:.9rem;opacity:.85}
+.periodes{padding-left:1.2rem}
+@media print{.entete,.pied,.btn{display:none}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
