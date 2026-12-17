@@ -158,6 +158,18 @@ section { padding: 4.2rem 0; }
 .maquette-corps p { margin: 0; font-size: .95rem; color: var(--gris); }
 .maquette-pied { padding: 1rem 1.8rem; background: var(--sauge-clair); font-size: .85rem; color: var(--gris); }
 
+/* Exemple : vignettes et fenêtre */
+.exemple-grille { display: grid; gap: 1.4rem; grid-template-columns: 1fr; margin-top: 1rem; }
+.exemple-grille figure { margin: 0; background: var(--blanc); border: 1px solid var(--trait); border-radius: var(--rayon); overflow: hidden; box-shadow: var(--ombre); }
+.exemple-grille img { display: block; width: 100%; height: auto; }
+.exemple-grille figcaption { padding: .8rem 1.2rem; font-family: var(--serif); color: var(--foret); font-weight: 600; }
+#fenetre-exemple { width: min(1100px, 96vw); height: 90vh; padding: 0; border: 0; border-radius: 16px; overflow: hidden; }
+#fenetre-exemple::backdrop { background: rgba(31, 47, 39, .7); }
+#fenetre-exemple[open] { display: flex; flex-direction: column; }
+.fenetre-barre { display: flex; justify-content: space-between; align-items: center; gap: .8rem; padding: .6rem 1rem; background: var(--foret-profond); color: #fff; font-size: .9rem; }
+.fenetre-barre button { border: 0; background: #fff; color: var(--foret); border-radius: 8px; padding: .35rem .9rem; cursor: pointer; font: inherit; font-weight: 600; white-space: nowrap; }
+#cadre-exemple { flex: 1; width: 100%; border: 0; }
+
 /* Offres */
 .offre { position: relative; background: var(--blanc); border: 1px solid var(--trait); border-radius: var(--rayon); padding: 2.2rem 1.9rem; box-shadow: var(--ombre); display: flex; flex-direction: column; }
 .offre.vedette { border: 1px solid var(--laiton); background: linear-gradient(180deg, #fffaf0, var(--blanc)); box-shadow: 0 18px 44px rgba(176, 138, 78, .22); }
@@ -202,6 +214,7 @@ section { padding: 4.2rem 0; }
 @media (min-width: 760px) {
   .hero .conteneur { grid-template-columns: 1.1fr .9fr; }
   .hero-texte { padding-bottom: 5rem; }
+  .exemple-grille { grid-template-columns: repeat(2, 1fr); }
   .grille.trois { grid-template-columns: repeat(3, 1fr); }
   .grille.deux, .comparatif { grid-template-columns: repeat(2, 1fr); }
   .grille.quatre { grid-template-columns: repeat(2, 1fr); }

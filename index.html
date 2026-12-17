@@ -126,25 +126,31 @@
     </div>
     <div class="mention-fictive">
       <span class="pastille-fictive">Exemple fictif</span>
-      <p>Ce gîte est imaginaire. Il illustre le style de votre futur site, qui sera réalisé avec vos vraies photos et vos vraies informations.</p>
+      <p>« Le Domaine des Hirondelles » n'existe pas : c'est un gîte imaginaire pour illustrer votre futur site. Vous pouvez choisir des dates et voir le prix, mais rien n'est envoyé. Le vôtre sera réalisé avec vos vraies photos et vos vraies informations.</p>
     </div>
 
-    <div class="maquette" role="img" aria-label="Maquette d'un site de gîte fictif">
-      <div class="maquette-barre"><i></i><i></i><i></i><span>www.gite-exemple.fr (fictif)</span></div>
-      <div class="maquette-hero">
-        <span class="ruban-fictif">Exemple fictif</span>
-        <span class="maquette-photo">Ici, vos photos</span>
-        <h3>Le Gîte de l'Exemple</h3>
-        <p>Gîte imaginaire — présenté pour illustration</p>
-        <span class="btn">Réserver en direct</span>
-      </div>
-      <div class="maquette-corps">
-        <div><h4>Le logement</h4><p>Une présentation claire de votre hébergement, de ses chambres et de ses équipements.</p></div>
-        <div><h4>Les environs</h4><p>Les visites, balades et bonnes adresses autour de chez vous.</p></div>
-        <div><h4>Réserver et nous contacter</h4><p>Un bouton de réservation et vos coordonnées, visibles dès l'arrivée sur le site.</p></div>
-      </div>
-      <div class="maquette-pied">Exemple fictif — aucun tarif, aucun avis et aucune photo réelle n'est présenté ici.</div>
+    <div class="exemple-grille">
+      <figure>
+        <img src="exemples/apercu-accueil.jpg" alt="Page d'accueil du gîte fictif Le Domaine des Hirondelles" width="800" height="500" loading="lazy">
+        <figcaption>La page d'accueil</figcaption>
+      </figure>
+      <figure>
+        <img src="exemples/apercu-reservation.jpg" alt="Module de réservation directe du gîte fictif" width="800" height="500" loading="lazy">
+        <figcaption>La réservation directe</figcaption>
+      </figure>
     </div>
+    <div class="actions" style="justify-content:center">
+      <button type="button" class="btn" id="ouvrir-exemple">Voir l'exemple en grand</button>
+      <a class="btn btn-contour" href="exemples/gite/index.html" target="_blank" rel="noopener">Ouvrir dans un nouvel onglet</a>
+    </div>
+
+    <dialog id="fenetre-exemple" aria-label="Exemple fictif de site de gîte">
+      <div class="fenetre-barre">
+        <span>Exemple fictif : vous pouvez cliquer, choisir des dates et voir le prix.</span>
+        <button type="button" id="fermer-exemple">Fermer ✕</button>
+      </div>
+      <iframe id="cadre-exemple" title="Exemple fictif de site de gîte" loading="lazy"></iframe>
+    </dialog>
   </div>
 </section>
 
@@ -238,5 +244,18 @@
   </div>
 </footer>
 
+<script>
+(function () {
+  var ouvrir = document.getElementById('ouvrir-exemple'), fenetre = document.getElementById('fenetre-exemple'),
+      cadre = document.getElementById('cadre-exemple');
+  if (!ouvrir || !fenetre || typeof fenetre.showModal !== 'function') { return; }
+  ouvrir.addEventListener('click', function () {
+    if (!cadre.getAttribute('src')) { cadre.setAttribute('src', 'exemples/gite/index.html'); }
+    fenetre.showModal();
+  });
+  document.getElementById('fermer-exemple').addEventListener('click', function () { fenetre.close(); });
+  fenetre.addEventListener('click', function (e) { if (e.target === fenetre) { fenetre.close(); } });
+})();
+</script>
 </body>
 </html>
