@@ -56,42 +56,24 @@
   <div class="conteneur">
     <div class="hero-texte">
       <span class="etiquette entree">Gîtes · Maisons d'hôtes · Locations de vacances</span>
-      <h1 class="entree d2">Plus de réservations <em>en direct</em>, moins de commissions.</h1>
-      <p class="chapo entree d3">Chaque réservation passée par une plateforme vous coûte une commission. Un site à votre image, chaleureux et rassurant, invite vos futurs voyageurs à réserver directement auprès de vous.</p>
+      <h1 class="entree d2"><span class="ligne">Plus de réservations</span> <em>en direct</em>, moins de commissions.</h1>
+      <p class="chapo entree d3">Chaque réservation passée par une plateforme vous coûte une commission. Un site à votre image invite vos futurs voyageurs à réserver directement auprès de vous.</p>
       <div class="actions entree d3">
         <a class="btn" href="#rdv">Prendre rendez-vous</a>
         <a class="btn btn-contour" href="#exemple">Voir un exemple</a>
       </div>
     </div>
-    <svg class="hero-dessin entree d2" viewBox="0 0 400 480" role="img" aria-label="Illustration : une maison de campagne au crépuscule, fenêtres allumées">
-      <defs>
-        <clipPath id="arche"><path d="M4 480V204A196 196 0 0 1 396 204V480Z"/></clipPath>
-        <linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#1c2c34"/><stop offset=".55" stop-color="#5b5a63"/><stop offset=".85" stop-color="#d79a6a"/><stop offset="1" stop-color="#f1cf9a"/>
-        </linearGradient>
-        <radialGradient id="lueur" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd98a" stop-opacity=".95"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient>
-      </defs>
-      <g clip-path="url(#arche)">
-        <rect width="400" height="480" fill="url(#ciel)"/>
-        <g fill="#fff4dc" opacity=".85"><circle cx="70" cy="90" r="1.6"/><circle cx="140" cy="60" r="1.2"/><circle cx="300" cy="80" r="1.6"/><circle cx="250" cy="130" r="1.1"/><circle cx="110" cy="150" r="1.1"/><circle cx="340" cy="150" r="1.3"/></g>
-        <circle cx="290" cy="300" r="70" fill="url(#lueur)" opacity=".6"/>
-        <path d="M0 372Q110 318 230 360T400 340V480H0Z" fill="#4a6657"/>
-        <path d="M312 330c14 28 14 62 0 100-14-38-14-72 0-100Z" fill="#22362b"/>
-        <path d="M352 352c11 22 11 48 0 78-11-30-11-56 0-78Z" fill="#2a4033"/>
-        <g>
-          <rect x="108" y="352" width="184" height="86" fill="#eadbbd"/>
-          <polygon points="94,356 200,282 306,356" fill="#6a3d2c"/>
-          <rect x="252" y="296" width="20" height="40" fill="#5a3326"/>
-          <circle cx="170" cy="380" r="30" fill="url(#lueur)"/><circle cx="238" cy="380" r="30" fill="url(#lueur)"/>
-          <rect x="154" y="366" width="32" height="34" rx="3" fill="#ffd98a"/>
-          <rect x="222" y="366" width="32" height="34" rx="3" fill="#ffd98a"/>
-          <path d="M170 366v34M154 383h32M238 366v34M222 383h32" stroke="#8a5a3e" stroke-width="2"/>
-          <path d="M188 438v-44a12 12 0 0 1 24 0v44Z" fill="#7a4a35"/>
-        </g>
-        <path d="M0 430Q100 404 200 424T400 410V480H0Z" fill="#2c4237"/>
-      </g>
-      <path d="M4 480V204A196 196 0 0 1 396 204V480" fill="none" stroke="#b08a4e" stroke-width="3"/>
-    </svg>
+    <div class="hero-mockup entree d2">
+      <button type="button" class="mock-cadre mock-principal" data-ouvrir-exemple aria-label="Voir l'exemple de site en grand">
+        <span class="mock-barre" aria-hidden="true"><i></i><i></i><i></i></span>
+        <img src="exemples/apercu-accueil.jpg" alt="Page d'accueil d'un site de gîte fictif, « Le Domaine des Hirondelles »" width="800" height="500">
+      </button>
+      <button type="button" class="mock-cadre mock-secondaire" data-ouvrir-exemple aria-label="Voir le module de réservation de l'exemple">
+        <span class="mock-barre" aria-hidden="true"><i></i><i></i><i></i></span>
+        <img src="exemples/apercu-reservation.jpg" alt="Réservation directe sur le site de gîte fictif" width="800" height="500" loading="lazy">
+      </button>
+      <p class="mock-note">Exemple fictif · cliquez pour l'essayer</p>
+    </div>
   </div>
 </section>
 
@@ -122,23 +104,6 @@
         </ul>
       </div>
     </div>
-    <div class="atouts">
-      <div>
-        <span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></span>
-        <h3>Gardez vos clients</h3>
-        <p>Un voyageur conquis peut revenir réserver directement chez vous, sans repasser par une plateforme.</p>
-      </div>
-      <div>
-        <span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span>
-        <h3>Une adresse à vous</h3>
-        <p>Sur votre carte de visite, vos annonces, vos réseaux : un seul lien pour réserver chez vous.</p>
-      </div>
-      <div>
-        <span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12 12 4l9 8v8H3z"/><path d="M10 20v-6h4v6"/></svg></span>
-        <h3>Votre ambiance, vos règles</h3>
-        <p>Vos photos, vos tarifs, vos conditions. Personne d'autre ne décide de votre vitrine.</p>
-      </div>
-    </div>
 
   </div>
 </section>
@@ -165,7 +130,7 @@
       </figure>
     </div>
     <div class="actions" style="justify-content:center">
-      <button type="button" class="btn" id="ouvrir-exemple">Voir l'exemple en grand</button>
+      <button type="button" class="btn" id="ouvrir-exemple" data-ouvrir-exemple>Voir l'exemple en grand</button>
       <a class="btn btn-contour" href="exemples/gite/index.html" target="_blank" rel="noopener">Ouvrir dans un nouvel onglet</a>
     </div>
 
@@ -184,7 +149,7 @@
     <div class="centre">
       <div class="ornement">✦</div>
       <h2>Deux offres, un seul paiement</h2>
-      <p class="intro">Dans les deux cas, vous avez un site à vous, adapté au mobile, avec réservation directe. Sans abonnement.</p>
+      <p class="intro intro-ligne">Dans les deux cas, vous avez un site à vous, adapté au mobile, avec réservation directe. Sans abonnement.</p>
     </div>
     <div class="grille deux" style="margin-top:2.6rem">
       <div class="offre">
@@ -271,12 +236,14 @@
 
 <script>
 (function () {
-  var ouvrir = document.getElementById('ouvrir-exemple'), fenetre = document.getElementById('fenetre-exemple'),
+  var declencheurs = document.querySelectorAll('[data-ouvrir-exemple]'), fenetre = document.getElementById('fenetre-exemple'),
       cadre = document.getElementById('cadre-exemple');
-  if (!ouvrir || !fenetre || typeof fenetre.showModal !== 'function') { return; }
-  ouvrir.addEventListener('click', function () {
-    if (!cadre.getAttribute('src')) { cadre.setAttribute('src', 'exemples/gite/index.html'); }
-    fenetre.showModal();
+  if (!declencheurs.length || !fenetre || typeof fenetre.showModal !== 'function') { return; }
+  Array.prototype.forEach.call(declencheurs, function (b) {
+    b.addEventListener('click', function () {
+      if (!cadre.getAttribute('src')) { cadre.setAttribute('src', 'exemples/gite/index.html'); }
+      fenetre.showModal();
+    });
   });
   document.getElementById('fermer-exemple').addEventListener('click', function () { fenetre.close(); });
   fenetre.addEventListener('click', function (e) { if (e.target === fenetre) { fenetre.close(); } });
